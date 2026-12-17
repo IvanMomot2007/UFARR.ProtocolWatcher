@@ -7,3 +7,4 @@ The application checks the latest stable GitHub Release from the **Провер�
 To publish an update, push a semantic version tag such as `v1.0.1`. The GitHub Actions workflow builds a self-contained `win-x64` package and attaches it and its checksum to a GitHub Release. The app's initial version is `1.0.0`; later releases use the version from their tag.
 
 Telegram settings are local application data and should not be committed to the repository.
+git push -u origin main
